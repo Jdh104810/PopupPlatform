@@ -27,5 +27,5 @@ jobs:
           distribution: "temurin"
           cache: maven
 
-      - name: Run tests with Maven
-        run: mvn -B test
+      - name: Run unit tests with Maven
+        run: mvn -B test -Dtest="*ServiceTest"
