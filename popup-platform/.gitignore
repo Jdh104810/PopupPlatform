@@ -1,0 +1,48 @@
+HELP.md
+target/
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
+
+src/main/resources/application-secret.properties
+
+### 이미지 업로드 폴더 ###
+uploads/
+
+# k6 로컬 테스트 계정 및 인증 정보
+k6/**/*.local.json
+
+# k6 환경변수 파일
+k6/.env
+k6/.env.*
+
+# k6 테스트 결과 파일
+k6/results/
